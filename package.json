@@ -1,0 +1,69 @@
+{
+    "name": "aora-bot-vue",
+    "version": "0.3.0",
+    "description": "Vue 3 bindings for @aora-bot/element: typed props, pointer following, events and controller access.",
+    "license": "MIT",
+    "author": "ccyun",
+    "homepage": "https://github.com/ccyun/aora-bot-vue#readme",
+    "bugs": {
+        "url": "https://github.com/ccyun/aora-bot-vue/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ccyun/aora-bot-vue.git"
+    },
+    "type": "module",
+    "main": "./dist/index.js",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js"
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "dist",
+        "README.md",
+        "README.zh-CN.md",
+        "LICENSE"
+    ],
+    "sideEffects": false,
+    "engines": {
+        "node": ">=20"
+    },
+    "keywords": [
+        "vue",
+        "vue3",
+        "aora-bot",
+        "web-component",
+        "avatar",
+        "mascot",
+        "character",
+        "svg",
+        "animation"
+    ],
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "build": "tsc -p tsconfig.build.json",
+        "typecheck": "tsc --noEmit -p tsconfig.json",
+        "test": "vitest run",
+        "prepack": "npm run typecheck && npm run test && npm run build"
+    },
+    "dependencies": {
+        "@aora-bot/element": "^0.3.0",
+        "@aora-bot/engine": "^0.3.0"
+    },
+    "peerDependencies": {
+        "vue": "^3.5.0"
+    },
+    "devDependencies": {
+        "@vue/server-renderer": "^3.5.46",
+        "typescript": "^6.0.3",
+        "vitest": "^5.1.2",
+        "vue": "^3.5.46"
+    }
+}
