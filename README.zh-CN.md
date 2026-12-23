@@ -4,7 +4,7 @@
 
 [`@aora-bot/element`](https://www.npmjs.com/package/@aora-bot/element) 的 Vue 3 绑定。`@aora-bot/element` 是以 Web Component 形式提供的程序化 Aora Bot 角色。
 
-组件用渲染函数实现，并在 `setup` 里幂等注册 `<aora-bot>`，所以消费者不需要配置 `isCustomElement`，也不用改 Vite / Vue 构建配置。除了元素自身的属性，它还提供 包自带的默认视觉设定、指针跟随视线与头部微动、本地化无障碍标签、hover / 点击交互，以及带类型的元素与控制器访问。
+组件用渲染函数实现，并在 `setup` 里幂等注册 `<aora-bot>`，所以消费者不需要配置 `isCustomElement`，也不用改 Vite / Vue 构建配置。除了元素自身的属性，它还提供包自带的默认视觉设定、指针跟随视线与头部微动、本地化无障碍标签、hover / 点击交互，以及带类型的元素与控制器访问。
 
 ## 环境要求
 

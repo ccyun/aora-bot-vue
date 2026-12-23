@@ -4,7 +4,7 @@ import type { PropType } from 'vue'
 /**
  * `<aora-bot>` 的 Vue props。
  *
- * 默认值体现 默认视觉设定（`capsule` 脸、`soft` 变体、240px 边长、脸略偏右），
+ * 默认值体现包自带的默认视觉设定（`capsule` 脸、`soft` 变体、240px 边长、脸略偏右），
  * 与元素自身出厂默认值不同的地方都以这里为准。
  */
 export const aoraBotProps = {
