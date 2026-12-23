@@ -1,6 +1,6 @@
 {
     "name": "aora-bot-vue",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "description": "Vue 3 bindings for @aora-bot/element: typed props, pointer following, events and controller access.",
     "license": "MIT",
     "author": "ccyun",
